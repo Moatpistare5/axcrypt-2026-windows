@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_axcrypt-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_axcrypt-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 AxCrypt 2026 is the current Windows build of Axantum Software AB's file encryption tool, version 9.0.0.95, updated on 29 May 2026 as a 116.15 MB installer for 32-bit and 64-bit Windows 7 through 11. It encrypts individual files and whole folders with AES while leaving the rest of the disk untouched, and it hooks into Explorer so the entire workflow starts from a right-click.
@@ -24,7 +24,7 @@ Keys are the part that makes it usable with other people. Every encrypted file g
 ![AxCrypt window with the context menu open showing Secure, Stop Securing, Anonymous Rename, Secure Delete and Options](screenshots/axcrypt-2026-menu.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_axcrypt-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_axcrypt-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -107,7 +107,7 @@ Yes. Version 9.0.0.95 is published as an x64 MSI and runs on 32-bit and 64-bit W
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_axcrypt-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_axcrypt-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
